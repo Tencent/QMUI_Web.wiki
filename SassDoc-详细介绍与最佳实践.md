@@ -1,4 +1,4 @@
-SassDoc 是一款专门为 Sass 代码生成注释的工具，通过 SassDoc，开发者可以通过类似 JSDoc 的方式在 Sass 代码上添加注释，然后直接用命令生成文档。最近在处理团队框架 [QMUI Web](https://github.com/QMUI/qmui_web) 时，遇到了需要为大量 Sass 方法写文档的问题，因此研究了这个工具，本文将会详细说明 SassDoc 的使用方法以及其中的最佳实践。
+SassDoc 是一款专门为 Sass 代码生成注释的工具，通过 SassDoc，开发者可以通过类似 JSDoc 的方式在 Sass 代码上添加注释，然后直接用命令生成文档。因为在 [QMUI Web](https://github.com/QMUI/qmui_web) 中需要为大量 Sass 方法写文档，因此研究了这个工具，本文将会详细说明 SassDoc 的使用方法以及其中的最佳实践。
 
 ## 基本使用
 
