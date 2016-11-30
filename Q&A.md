@@ -38,3 +38,7 @@ QMUI Sass 配置表是很多 Sass 变量的合集，分别由 CSS Reset，Common
   }
 }
 ```
+
+## 遇到环境配置问题？
+
+QMUI Web 的运行依赖于 gulp，Sass，Compass，Node.js（gulp 需要依赖）以及 Ruby（Sass 和 Compass 需要依赖），以上工具和环境除 Node.js 必须使用 4.0 以上版本外，其他工具都无具体版本要求，但建议都使用最新官方稳定版运行 QMUI Web。
