@@ -1,1 +1,1 @@
-QMUI 产生**不兼容 API**的重大更新后，旧版本的相关配置说明会转移至 Github WIKI。
+QMUI 产生**不兼容 API** 的重大更新后，旧版本的相关配置说明会转移至 Github WIKI。
