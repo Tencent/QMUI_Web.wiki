@@ -1,5 +1,9 @@
 [Home](https://github.com/QMUI/qmui_web/wiki)
 
+[Upgrade](https://github.com/QMUI/QMUI_Web/wiki/Upgrade)
+
+[1.x 版本相关配置](https://github.com/QMUI/QMUI_Web/wiki/1.x-%E7%89%88%E6%9C%AC%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
+
 [Q&A](https://github.com/QMUI/qmui_web/wiki/Q&A)
 
 [1. 为什么采用原生 SASS 和 Compass？](https://github.com/QMUI/qmui_web/wiki/Q&A#%E4%B8%BA%E4%BB%80%E4%B9%88%E9%87%87%E7%94%A8%E5%8E%9F%E7%94%9F-sass-%E5%92%8C-compass)
