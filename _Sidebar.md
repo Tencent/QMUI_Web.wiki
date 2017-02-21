@@ -2,7 +2,7 @@
 
 [Upgrade](https://github.com/QMUI/QMUI_Web/wiki/Upgrade)
 
-[1.x 版本相关配置](https://github.com/QMUI/QMUI_Web/wiki/1.x-%E7%89%88%E6%9C%AC%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
+[1. 1.x 版本相关配置](https://github.com/QMUI/QMUI_Web/wiki/1.x-%E7%89%88%E6%9C%AC%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
 
 [Q&A](https://github.com/QMUI/qmui_web/wiki/Q&A)
 
