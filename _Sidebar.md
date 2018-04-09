@@ -6,7 +6,7 @@
 
 [2. 遇到环境配置问题？](https://github.com/QMUI/qmui_web/wiki/Q&A#%E9%81%87%E5%88%B0%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E9%97%AE%E9%A2%98)
 
-[3. 从 1.x 升级到 2.0.0](https://github.com/Tencent/QMUI_Web/wiki/%E4%BB%8E-1.x-%E7%B3%BB%E5%88%97%E7%89%88%E6%9C%AC%E5%8D%87%E7%BA%A7%E5%88%B0-2.0.0)
+[3. 从 1.x 系列版本升级到 2.0.0](https://github.com/Tencent/QMUI_Web/wiki/%E4%BB%8E-1.x-%E7%B3%BB%E5%88%97%E7%89%88%E6%9C%AC%E5%8D%87%E7%BA%A7%E5%88%B0-2.0.0)
 
 [技术分享](https://github.com/QMUI/qmui_web/wiki/%E6%8A%80%E6%9C%AF%E5%88%86%E4%BA%AB)
 
